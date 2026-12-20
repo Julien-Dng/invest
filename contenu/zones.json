@@ -1,0 +1,260 @@
+[
+  {
+    "titre": "Détective privé à Nîmes",
+    "slug": "detective-prive-nimes",
+    "description": "Agence de recherches privées basée à Nîmes (Gard). Enquêtes confidentielles pour particuliers et entreprises. Devis gratuit.",
+    "intro": "{agence} est établie à Nîmes, dans le Gard. L’agence mène des enquêtes confidentielles pour les particuliers, les entreprises, les collectivités et les associations de la ville et de son agglomération, et travaille en lien avec les avocats du ressort de la cour d’appel de Nîmes. Le premier échange est téléphonique, gratuit et sans engagement ; si l’enquête est possible, un rendez-vous a lieu dans un lieu public discret.",
+    "liens": [
+      1,
+      5,
+      15,
+      23,
+      27,
+      13
+    ],
+    "faq": [
+      [
+        "Où se déroule le premier rendez-vous ?",
+        "Dans un lieu public discret, choisi avec vous."
+      ],
+      [
+        "L’agence reçoit-elle dans plusieurs langues ?",
+        "Oui : français, anglais, espagnol et arabe."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé à Alès",
+    "slug": "detective-prive-ales",
+    "description": "Enquêtes privées confidentielles à Alès et dans le bassin alésien. Agence agréée basée à Nîmes. Devis gratuit.",
+    "intro": "L’agence se déplace à Alès et dans les communes alentour pour mener ses missions : recherches de personnes, constats de comportements, vérifications pour des litiges familiaux, immobiliers ou professionnels. Les déplacements, indiqués dans le devis, restent transparents. Le premier échange se fait par téléphone, sans engagement.",
+    "liens": [
+      15,
+      21,
+      22,
+      6,
+      25,
+      16
+    ],
+    "faq": [
+      [
+        "L’agence intervient-elle le soir ou le week-end ?",
+        "Oui, quand l’enquête l’exige ; les modalités sont précisées dans le devis."
+      ],
+      [
+        "Peut-on rencontrer l’agence à Alès ?",
+        "Oui, un rendez-vous peut être fixé dans un lieu public discret."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé à Uzès",
+    "slug": "detective-prive-uzes",
+    "description": "Enquêtes discrètes à Uzès et dans l’Uzège : particuliers, entreprises, successions. Agence agréée basée à Nîmes.",
+    "intro": "Dans une ville où chacun se connaît, la discrétion est un impératif. L’agence intervient à Uzès et dans les environs avec une présence mesurée, pour des enquêtes familiales, patrimoniales ou professionnelles. Le premier échange est confidentiel, gratuit et se déroule par téléphone.",
+    "liens": [
+      10,
+      9,
+      21,
+      22,
+      13,
+      2
+    ],
+    "faq": [
+      [
+        "Les voisins peuvent-ils s’apercevoir de l’enquête ?",
+        "L’agence adapte ses méthodes pour rester discrète."
+      ],
+      [
+        "Peut-on rester anonyme au premier contact ?",
+        "Oui, un pseudonyme est accepté dans le formulaire."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé à Bagnols-sur-Cèze",
+    "slug": "detective-prive-bagnols-sur-ceze",
+    "description": "Agence de recherches privées intervenant à Bagnols-sur-Cèze et dans le Gard rhodanien. Devis gratuit.",
+    "intro": "L’agence intervient à Bagnols-sur-Cèze et dans le nord-est du Gard pour des missions de recherche et de vérification : litiges professionnels, fraudes, recherches de personnes et enquêtes familiales. Les entreprises du secteur peuvent la solliciter pour des vérifications avant embauche ou avant contrat.",
+    "liens": [
+      23,
+      28,
+      29,
+      27,
+      15,
+      5
+    ],
+    "faq": [
+      [
+        "L’agence travaille-t-elle avec les entreprises locales ?",
+        "Oui, pour des vérifications, des fraudes et des litiges."
+      ],
+      [
+        "Comment se déroule un déplacement ?",
+        "Les frais sont précisés dans le devis."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé à Beaucaire",
+    "slug": "detective-prive-beaucaire",
+    "description": "Enquêtes privées à Beaucaire et dans le Gard : recherches de personnes, litiges familiaux, vérifications.",
+    "intro": "Beaucaire, sur le Rhône, est à la limite du Gard et des Bouches-du-Rhône. L’agence y intervient pour des recherches de personnes, des litiges familiaux, des vérifications d’adresse et des enquêtes sur des activités professionnelles, et poursuit ses missions de l’autre côté du fleuve si nécessaire.",
+    "liens": [
+      16,
+      15,
+      12,
+      6,
+      19,
+      8
+    ],
+    "faq": [
+      [
+        "L’agence peut-elle poursuivre une mission hors du Gard ?",
+        "Oui, sur tout le territoire national."
+      ],
+      [
+        "Un premier échange est-il payant ?",
+        "Non, il est gratuit."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé à Montpellier",
+    "slug": "detective-prive-montpellier",
+    "description": "Enquêtes confidentielles à Montpellier et dans l’Hérault. Agence agréée basée à Nîmes, déplacement sur dossier.",
+    "intro": "L’agence intervient à Montpellier, préfecture de l’Hérault, sur dossier et sur déplacement depuis Nîmes. Les missions menées dans la métropole couvrent les enquêtes familiales, les fraudes, les vérifications avant contrat et les recherches de personnes, en lien avec les avocats du barreau local ou ceux de votre choix.",
+    "liens": [
+      1,
+      11,
+      29,
+      26,
+      15,
+      14
+    ],
+    "faq": [
+      [
+        "Les frais de déplacement sont-ils majorés ?",
+        "Ils sont indiqués dans le devis et facturés selon la réalité de la mission."
+      ],
+      [
+        "Peut-on travailler avec mon avocat montpelliérain ?",
+        "Oui, avec l’avocat de votre choix."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé à Avignon",
+    "slug": "detective-prive-avignon",
+    "description": "Agence de recherches privées intervenant à Avignon et en Vaucluse, sur dossier. Enquêtes discrètes, devis gratuit.",
+    "intro": "Avignon, préfecture du Vaucluse, est toute proche du Gard. L’agence s’y rend pour des enquêtes familiales, des litiges professionnels et des recherches documentaires ou de terrain. Chaque mission fait l’objet d’un devis détaillé, avec les frais de déplacement indiqués.",
+    "liens": [
+      2,
+      5,
+      27,
+      28,
+      16,
+      13
+    ],
+    "faq": [
+      [
+        "L’agence intervient-elle en Provence ?",
+        "Oui, dans toute la région sur dossier."
+      ],
+      [
+        "Quel est le délai de prise en charge ?",
+        "Un premier échange téléphonique est possible rapidement ; le calendrier de la mission est précisé au devis."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé à Arles",
+    "slug": "detective-prive-arles",
+    "description": "Enquêtes privées à Arles et en Camargue, sur dossier. Agence agréée basée à Nîmes. Premier échange gratuit.",
+    "intro": "Arles et la Camargue sont voisines du Gard. L’agence y intervient sur dossier pour des enquêtes familiales, des fraudes, des recherches de personnes ou des litiges de voisinage. Le premier échange est téléphonique, gratuit et confidentiel.",
+    "liens": [
+      15,
+      21,
+      8,
+      25,
+      35,
+      23
+    ],
+    "faq": [
+      [
+        "L’agence se déplace-t-elle en Camargue ?",
+        "Oui, selon la mission."
+      ],
+      [
+        "Comment prendre contact ?",
+        "Par e-mail ou par le formulaire du site."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé dans le Gard",
+    "slug": "detective-prive-gard",
+    "description": "Agence de recherches privées implantée dans le Gard. Enquêtes confidentielles à Nîmes, Alès, Uzès, Bagnols-sur-Cèze, Beaucaire.",
+    "intro": "L’agence est implantée à Nîmes et intervient dans tout le département du Gard, de la plaine aux Cévennes. Elle propose des enquêtes pour particuliers, entreprises, collectivités et associations, avec un premier échange confidentiel et un devis gratuit.",
+    "liens": [
+      "Nîmes",
+      "Alès",
+      "Uzès",
+      "Bagnols-sur-Cèze",
+      "Beaucaire"
+    ],
+    "faq": [
+      [
+        "Quelles villes du Gard sont couvertes ?",
+        "Toutes, sur déplacement depuis Nîmes."
+      ],
+      [
+        "Y a-t-il des frais de déplacement ?",
+        "Oui, précisés dans le devis."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé en Occitanie",
+    "slug": "detective-prive-occitanie",
+    "description": "Agence agréée basée à Nîmes, intervenant dans toute l’Occitanie : Gard, Hérault et départements voisins, sur dossier.",
+    "intro": "Basée dans le Gard, l’agence intervient dans toute la région Occitanie, de Montpellier à ses environs et au-delà, sur dossier. Pour une mission impliquant plusieurs départements, elle organise ses déplacements et ses éventuels relais avec des confrères agréés.",
+    "liens": [
+      "Montpellier",
+      "Nîmes",
+      "Alès"
+    ],
+    "faq": [
+      [
+        "L’agence intervient-elle dans les Pyrénées ou à Toulouse ?",
+        "Oui, sur dossier, avec des frais de déplacement précisés au devis."
+      ],
+      [
+        "Peut-elle s’appuyer sur des confrères ?",
+        "Oui, lorsque la mission l’exige."
+      ]
+    ]
+  },
+  {
+    "titre": "Détective privé en France et à l'international",
+    "slug": "france-et-international",
+    "description": "Interventions partout en France et, selon les cas, à l’étranger via des confrères agréés. Agence basée à Nîmes.",
+    "intro": "L’agence se déplace sur l’ensemble du territoire national. À l’étranger, elle intervient dans le respect de la législation locale, par l’intermédiaire de confrères agréés dans le pays concerné. L’agence reçoit ses mandants en français, en anglais, en espagnol et en arabe, ce qui facilite les dossiers internationaux ou familiaux entre plusieurs pays.",
+    "liens": [
+      "Nîmes",
+      "Montpellier",
+      "Avignon",
+      "Arles"
+    ],
+    "faq": [
+      [
+        "Peut-on enquêter à l’étranger ?",
+        "Cela dépend de la législation locale ; l’agence étudie la faisabilité avec vous."
+      ],
+      [
+        "Dans quelles langues l’agence échange-t-elle ?",
+        "Français, anglais, espagnol et arabe."
+      ]
+    ]
+  }
+]

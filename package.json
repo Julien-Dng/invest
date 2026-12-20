@@ -1,0 +1,8 @@
+{
+  "name": "agence-investigations-nimes",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Site vitrine français, sans dépendance",
+  "scripts": { "start": "node serveur.js", "test": "node verification.js" },
+  "engines": { "node": ">=18" }
+}

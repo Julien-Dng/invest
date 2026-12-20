@@ -1,0 +1,1437 @@
+[
+  {
+    "id": 1,
+    "titre": "Adultère et divorce",
+    "slug": "adultere-et-divorce",
+    "seo": "Adultère et divorce | Détective privé à Nîmes",
+    "description": "Constat d’adultère et éléments utiles à un divorce : enquête discrète d’une agence agréée à Nîmes. Devis gratuit.",
+    "intro": "Un doute sur la fidélité de votre conjoint, ou un divorce déjà engagé : dans les deux cas, des faits précis valent mieux que des soupçons. L’agence recueille des constatations objectives que votre avocat pourra apprécier.",
+    "cas": [
+      "Vous soupçonnez une liaison et souhaitez des faits avant d’agir.",
+      "Vous envisagez un divorce pour faute.",
+      "Les explications de votre conjoint ne correspondent pas à ce que vous constatez."
+    ],
+    "actions": [
+      "Observer les déplacements et les fréquentations depuis la voie publique ou des lieux ouverts au public.",
+      "Établir une chronologie datée des faits constatés.",
+      "Réaliser des photographies datées, dans le respect de la loi.",
+      "Consigner le tout dans un rapport factuel."
+    ],
+    "limite": "L’enquête se limite à ce qui est visible depuis un lieu public ou accessible au public. Aucune intrusion dans un domicile, aucune écoute, aucun accès aux correspondances.",
+    "faq": [
+      [
+        "L’adultère est-il encore une faute en droit du divorce ?",
+        "Il peut constituer une violation des devoirs du mariage et fonder un divorce pour faute ; le juge aux affaires familiales en apprécie les conséquences. Votre avocat vous conseille sur la stratégie."
+      ],
+      [
+        "Les éléments seront-ils utilisables ?",
+        "Le rapport peut être produit par votre avocat, à condition que les éléments aient été recueillis loyalement. C’est pourquoi l’agence n’emploie que des moyens licites."
+      ]
+    ],
+    "liens": [
+      2,
+      5,
+      7
+    ]
+  },
+  {
+    "id": 2,
+    "titre": "Litige conjugal",
+    "slug": "litige-conjugal",
+    "seo": "Litige conjugal | Détective privé à Nîmes",
+    "description": "Versions qui divergent dans un couple : l’agence réunit des éléments objectifs pour clarifier la situation. Devis gratuit.",
+    "intro": "Quand les versions des faits divergent au sein d’un couple, chacun reste sur ses certitudes. Des éléments objectifs permettent de sortir du doute et d’envisager la suite, à l’amiable ou devant un juge.",
+    "cas": [
+      "Votre conjoint conteste des faits que vous jugez établis.",
+      "Vous craignez que des biens ou des revenus soient dissimulés avant une séparation.",
+      "Vous voulez comprendre une situation avant de choisir une démarche."
+    ],
+    "actions": [
+      "Vérifier les faits allégués par l’un ou l’autre.",
+      "Documenter la situation professionnelle et le mode de vie apparents.",
+      "Recueillir des informations accessibles par des sources licites.",
+      "Présenter les résultats dans un rapport impartial."
+    ],
+    "limite": "L’agence agit pour un seul mandant. En cas de danger immédiat, appelez le 17 ou le 112 sans attendre.",
+    "faq": [
+      [
+        "Peut-on enquêter alors que nous vivons encore ensemble ?",
+        "Oui, mais l’enquête porte uniquement sur ce qui est observable à l’extérieur du domicile, sans intrusion ni accès aux correspondances."
+      ],
+      [
+        "Faut-il déjà avoir un avocat ?",
+        "Ce n’est pas obligatoire pour commencer. Il est recommandé pour que l’enquête réponde aux besoins précis de la procédure."
+      ]
+    ],
+    "liens": [
+      1,
+      4,
+      6
+    ]
+  },
+  {
+    "id": 3,
+    "titre": "Enquête pré-nuptiale",
+    "slug": "enquete-pre-nuptiale",
+    "seo": "Enquête pré-nuptiale | Détective privé à Nîmes",
+    "description": "Vérifier discrètement la sincérité d’un futur conjoint avant le mariage. Agence agréée à Nîmes, devis gratuit.",
+    "intro": "S’engager dans le mariage suppose de pouvoir se fier à ce que l’on vous a dit. L’enquête pré-nuptiale vérifie la cohérence des informations communiquées par votre futur conjoint, avec rigueur et discrétion.",
+    "cas": [
+      "Certaines déclarations de votre futur conjoint vous paraissent floues ou contradictoires.",
+      "Un projet de mariage s’accompagne d’engagements financiers importants.",
+      "Vous voulez vérifier une situation matrimoniale ou professionnelle annoncée."
+    ],
+    "actions": [
+      "Vérifier la situation matrimoniale déclarée.",
+      "Contrôler la réalité de l’activité professionnelle annoncée.",
+      "Repérer un endettement ou des litiges rendus publics.",
+      "Remettre un rapport circonstancié, sans jugement de valeur."
+    ],
+    "limite": "L’agence ne travaille que sur des informations accessibles par des sources licites et refuse toute demande motivée par la malveillance ou le harcèlement.",
+    "faq": [
+      [
+        "Est-il légal d’enquêter sur son futur conjoint ?",
+        "Oui, avec un intérêt légitime et des moyens licites, dans le respect de sa vie privée. L’agence apprécie chaque demande avant de l’accepter."
+      ],
+      [
+        "La personne concernée sera-t-elle prévenue ?",
+        "L’agence ne prend pas contact avec elle. La décision d’en parler vous appartient."
+      ]
+    ],
+    "liens": [
+      13,
+      20,
+      11
+    ]
+  },
+  {
+    "id": 4,
+    "titre": "Abandon de domicile",
+    "slug": "abandon-de-domicile",
+    "seo": "Abandon de domicile | Détective privé à Nîmes",
+    "description": "Départ du domicile conjugal : l’agence documente les faits et peut aider à retrouver une adresse pour une démarche légitime.",
+    "intro": "Le départ d’un conjoint du domicile commun pose des questions pratiques et juridiques, surtout lorsqu’une procédure de divorce se prépare. Il faut alors établir les faits et, parfois, savoir où adresser un acte.",
+    "cas": [
+      "Votre conjoint est parti sans explication ni nouvelle adresse.",
+      "Vous devez lui faire parvenir un acte de procédure.",
+      "Vous voulez comprendre les circonstances de son départ."
+    ],
+    "actions": [
+      "Documenter les circonstances et la date du départ.",
+      "Vérifier la situation actuelle de la personne.",
+      "Rechercher son adresse lorsque le motif est légitime.",
+      "Rendre compte dans un rapport remis à votre avocat."
+    ],
+    "limite": "Une adresse n’est recherchée que pour un motif légitime (procédure, signification d’un acte, obligation familiale). Si le départ résulte de violences, l’agence ne communique pas l’adresse.",
+    "faq": [
+      [
+        "Peut-on retrouver un conjoint parti sans laisser d’adresse ?",
+        "Souvent oui, par des recherches documentaires et des vérifications de terrain, sans garantie de résultat."
+      ],
+      [
+        "Le départ du domicile conjugal peut-il être invoqué en justice ?",
+        "Il peut l’être dans une procédure de divorce ; le juge en apprécie les circonstances, notamment les motifs du départ."
+      ]
+    ],
+    "liens": [
+      16,
+      15,
+      1
+    ]
+  },
+  {
+    "id": 5,
+    "titre": "Garde d’enfants",
+    "slug": "garde-d-enfants",
+    "seo": "Garde d’enfants | Détective privé à Nîmes",
+    "description": "Inquiétudes sur la sécurité ou l’accueil d’un enfant : l’agence recueille des constatations objectives. Devis gratuit.",
+    "intro": "Lors d’une séparation, les modalités de garde peuvent devenir un sujet de conflit. Quand une inquiétude existe sur les conditions d’accueil ou la sécurité d’un enfant, il faut pouvoir s’appuyer sur des faits.",
+    "cas": [
+      "Vous doutez des conditions d’accueil chez l’autre parent.",
+      "Les droits de visite ou d’hébergement ne sont pas respectés.",
+      "Un juge aux affaires familiales doit statuer sur la résidence de l’enfant."
+    ],
+    "actions": [
+      "Observer la vie quotidienne autour de l’enfant depuis l’extérieur.",
+      "Constater les horaires, les trajets et les personnes présentes.",
+      "Vérifier la réalité de certaines affirmations.",
+      "Établir un rapport destiné à éclairer la procédure."
+    ],
+    "limite": "L’agence n’interroge jamais l’enfant et ne le met pas en situation d’être entendu. Ses constatations servent l’intérêt de l’enfant, jamais un règlement de comptes.",
+    "faq": [
+      [
+        "Le rapport influence-t-il la décision du juge ?",
+        "Il constitue un élément parmi d’autres, que le juge aux affaires familiales apprécie librement."
+      ],
+      [
+        "Les enfants peuvent-ils être photographiés ?",
+        "L’agence limite les images à ce qui est strictement utile et protège l’image des mineurs."
+      ]
+    ],
+    "liens": [
+      6,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6,
+    "titre": "Pension alimentaire",
+    "slug": "pension-alimentaire",
+    "seo": "Pension alimentaire | Détective privé à Nîmes",
+    "description": "Revenus dissimulés ou train de vie incohérent : éléments utiles à la fixation ou à la révision d’une pension alimentaire.",
+    "intro": "Les ressources d’un parent évoluent, et certaines ne sont pas déclarées. La pension versée peut alors ne plus refléter la réalité, au détriment de l’enfant et du parent qui l’élève.",
+    "cas": [
+      "Le niveau de vie de l’autre parent paraît incompatible avec ses revenus déclarés.",
+      "Vous soupçonnez une activité professionnelle non déclarée.",
+      "Une demande de fixation ou de révision de pension est envisagée."
+    ],
+    "actions": [
+      "Vérifier l’activité professionnelle réelle.",
+      "Documenter le niveau de vie observable.",
+      "Identifier des éléments de patrimoine accessibles par des sources licites.",
+      "Consigner les écarts relevés dans un rapport."
+    ],
+    "limite": "L’agence n’accède pas aux comptes bancaires, couverts par le secret bancaire. Seuls les éléments obtenus légalement sont retenus.",
+    "faq": [
+      [
+        "La pension peut-elle être révisée ?",
+        "Oui, si la situation des parents ou les besoins de l’enfant changent. C’est le juge aux affaires familiales qui décide."
+      ],
+      [
+        "L’agence peut-elle consulter les comptes de l’autre parent ?",
+        "Non. Elle documente les ressources et le train de vie par des moyens licites."
+      ]
+    ],
+    "liens": [
+      7,
+      5,
+      11
+    ]
+  },
+  {
+    "id": 7,
+    "titre": "Prestation compensatoire",
+    "slug": "prestation-compensatoire",
+    "seo": "Prestation compensatoire | Détective privé Nîmes",
+    "description": "Ressources et patrimoine d’un conjoint : enquête financière discrète pour éclairer le calcul de la prestation compensatoire.",
+    "intro": "En cas de divorce, la prestation compensatoire vise à corriger la disparité de niveau de vie créée par la rupture. Son évaluation dépend des revenus et du patrimoine de chacun ; des informations incomplètes peuvent la fausser.",
+    "cas": [
+      "Vous craignez des ressources ou des biens dissimulés par votre conjoint.",
+      "Son train de vie semble supérieur à ses revenus déclarés.",
+      "Votre avocat prépare une demande ou une contestation."
+    ],
+    "actions": [
+      "Rechercher des éléments de patrimoine accessibles par des sources licites.",
+      "Vérifier l’activité professionnelle et les revenus apparents.",
+      "Documenter le mode de vie observable.",
+      "Remettre un rapport à votre avocat."
+    ],
+    "limite": "Le juge fonde son évaluation sur les déclarations et les pièces des époux. Le rapport de l’agence apporte un éclairage complémentaire ; il ne les remplace pas.",
+    "faq": [
+      [
+        "Qu’est-ce que la prestation compensatoire ?",
+        "Une somme destinée à compenser la disparité de niveau de vie créée par la rupture du mariage, fixée par le juge."
+      ],
+      [
+        "À quel moment lancer l’enquête ?",
+        "Avant ou pendant la procédure de divorce, en lien avec votre avocat."
+      ]
+    ],
+    "liens": [
+      6,
+      1,
+      11
+    ]
+  },
+  {
+    "id": 8,
+    "titre": "Escroquerie et abus de confiance",
+    "slug": "escroquerie-et-abus-de-confiance",
+    "seo": "Escroquerie et abus de confiance | Détective Nîmes",
+    "description": "Victime d’une escroquerie ou d’un abus de confiance ? L’agence réunit des éléments utiles à votre dossier. Devis gratuit.",
+    "intro": "L’escroquerie (obtenir un bien ou de l’argent par la tromperie, article 313-1 du Code pénal) et l’abus de confiance (détourner ce qui a été remis pour un usage précis, article 314-1) causent des pertes lourdes. Établir les faits est la première étape pour agir.",
+    "cas": [
+      "Une somme versée n’a pas servi à ce qui avait été convenu.",
+      "Un interlocuteur a disparu après avoir reçu de l’argent ou un bien.",
+      "Votre avocat a besoin d’éléments pour étayer une plainte."
+    ],
+    "actions": [
+      "Vérifier l’identité et le parcours de la personne mise en cause.",
+      "Rechercher son activité, ses sociétés et ses biens accessibles légalement.",
+      "Rassembler et dater les éléments recueillis.",
+      "Remettre un rapport à votre avocat."
+    ],
+    "limite": "L’agence n’a pas de pouvoir d’enquête judiciaire. La plainte auprès de la police, de la gendarmerie ou du procureur reste la voie pénale ; le rapport vient en complément.",
+    "faq": [
+      [
+        "Quelle différence entre escroquerie et abus de confiance ?",
+        "Dans l’escroquerie, la tromperie précède la remise ; dans l’abus de confiance, la remise était volontaire et c’est son usage qui a été détourné."
+      ],
+      [
+        "Peut-on récupérer son argent ?",
+        "L’agence ne peut le promettre. Ses recherches peuvent faciliter les démarches de recouvrement menées par votre avocat ou un commissaire de justice."
+      ]
+    ],
+    "liens": [
+      11,
+      12,
+      20
+    ]
+  },
+  {
+    "id": 9,
+    "titre": "Abus de faiblesse",
+    "slug": "abus-de-faiblesse",
+    "seo": "Abus de faiblesse | Détective privé à Nîmes",
+    "description": "Un proche vulnérable semble sous influence ? L’agence documente les faits avec discrétion pour le protéger.",
+    "intro": "Demandes d’argent répétées, donations inhabituelles, isolement progressif : quand un proche vulnérable semble sous l’emprise d’un tiers, il faut établir les faits avant d’agir. L’abus de faiblesse est puni par l’article 223-15-2 du Code pénal.",
+    "cas": [
+      "Un parent âgé ou fragile fait des dons ou des virements inhabituels.",
+      "Un tiers s’impose dans son quotidien et l’isole de sa famille.",
+      "Vous préparez un signalement ou une demande de protection."
+    ],
+    "actions": [
+      "Observer l’entourage et les visites depuis l’extérieur.",
+      "Identifier les personnes qui gravitent autour du proche.",
+      "Documenter les circonstances susceptibles de caractériser l’abus.",
+      "Remettre un rapport à votre avocat ou aux autorités."
+    ],
+    "limite": "La mission suppose un mandat d’un membre de la famille ou d’un représentant. L’agence n’aborde pas la personne vulnérable. En cas de maltraitance, le 3977 est joignable.",
+    "faq": [
+      [
+        "Qui peut demander cette mission ?",
+        "Un proche, ou le représentant légal de la personne vulnérable."
+      ],
+      [
+        "Faut-il prévenir les autorités ?",
+        "Si la personne est en danger, oui sans attendre. Le rapport peut ensuite appuyer le signalement."
+      ]
+    ],
+    "liens": [
+      10,
+      8,
+      13
+    ]
+  },
+  {
+    "id": 10,
+    "titre": "Successions et recherche d’héritiers",
+    "slug": "successions-et-heritages",
+    "seo": "Successions et héritiers | Détective privé à Nîmes",
+    "description": "Héritier introuvable, bien dissimulé, héritage contesté : recherches discrètes en lien avec votre notaire ou avocat.",
+    "intro": "Une succession peut se bloquer quand un héritier reste introuvable, qu’un bien semble caché ou qu’un testament est contesté. Des recherches méthodiques permettent de reprendre le dossier avec des éléments concrets.",
+    "cas": [
+      "Un héritier ne répond plus et son adresse est inconnue.",
+      "Vous craignez la dissimulation de biens avant le partage.",
+      "Les circonstances d’un testament ou d’une donation vous intriguent."
+    ],
+    "actions": [
+      "Rechercher et localiser des héritiers.",
+      "Identifier des éléments de patrimoine accessibles légalement.",
+      "Recueillir des informations sur des opérations suspectes.",
+      "Rendre compte au notaire ou à l’avocat chargé du dossier."
+    ],
+    "limite": "L’agence ne remplace ni le notaire ni le généalogiste successoral. Elle intervient en complément, pour les recherches de terrain et documentaires.",
+    "faq": [
+      [
+        "Qu’est-ce que le recel successoral ?",
+        "C’est le fait de dissimuler un bien ou un héritier pour fausser le partage. Il est sanctionné par le Code civil."
+      ],
+      [
+        "Peut-on retrouver un héritier à l’étranger ?",
+        "Souvent, avec des recherches plus longues et, selon les cas, des confrères sur place."
+      ]
+    ],
+    "liens": [
+      15,
+      9,
+      11
+    ]
+  },
+  {
+    "id": 11,
+    "titre": "Enquête de solvabilité, de patrimoine et financière",
+    "slug": "enquete-de-solvabilite-et-patrimoine",
+    "seo": "Enquête de solvabilité et patrimoine | Nîmes",
+    "description": "Évaluer la solvabilité d’un débiteur ou d’un partenaire : enquête patrimoniale licite, pour particuliers et entreprises.",
+    "intro": "Avant d’accorder un crédit, de s’associer ou de lancer un recouvrement, mieux vaut connaître la capacité réelle de l’autre partie à tenir ses engagements. L’enquête de solvabilité éclaire cette décision.",
+    "cas": [
+      "Vous avez une créance et ignorez où se trouvent les biens du débiteur.",
+      "Vous envisagez un partenariat ou un prêt important.",
+      "Un commissaire de justice a besoin d’informations pour agir."
+    ],
+    "actions": [
+      "Identifier les biens immobiliers et les sociétés connus par des sources publiques.",
+      "Vérifier l’activité professionnelle et les mandats exercés.",
+      "Évaluer l’écart entre train de vie et ressources apparentes.",
+      "Remettre un rapport exploitable pour le recouvrement."
+    ],
+    "limite": "L’agence n’a pas accès aux comptes bancaires, protégés par le secret bancaire. Elle travaille uniquement avec des sources licites.",
+    "faq": [
+      [
+        "Cette enquête s’adresse-t-elle aux entreprises ?",
+        "Oui, aux particuliers comme aux entreprises, avant un contrat ou pour un recouvrement."
+      ],
+      [
+        "Garantit-elle le recouvrement ?",
+        "Non. Elle apporte des informations pour choisir la démarche la plus adaptée."
+      ]
+    ],
+    "liens": [
+      12,
+      29,
+      8
+    ]
+  },
+  {
+    "id": 12,
+    "titre": "Recherche de débiteurs",
+    "slug": "recherche-de-debiteurs",
+    "seo": "Recherche de débiteurs | Détective privé à Nîmes",
+    "description": "Débiteur introuvable ou insolvable en apparence ? L’agence le localise et documente sa situation. Devis gratuit.",
+    "intro": "Un jugement ou une facture impayée ne sert à rien si le débiteur reste introuvable. L’agence recherche sa nouvelle adresse et sa situation pour permettre au recouvrement de redémarrer.",
+    "cas": [
+      "Le débiteur a déménagé sans laisser d’adresse.",
+      "Une signification d’acte a échoué.",
+      "Vous voulez savoir s’il travaille ou possède des biens."
+    ],
+    "actions": [
+      "Localiser le débiteur par recoupement et vérifications de terrain.",
+      "Confirmer son domicile ou son lieu de travail.",
+      "Collecter des informations utiles à son recouvrement.",
+      "Transmettre les résultats à votre avocat ou au commissaire de justice."
+    ],
+    "limite": "L’agence ne pratique ni pression ni harcèlement. Elle ne procède pas elle-même au recouvrement, qui revient à votre avocat ou à un commissaire de justice.",
+    "faq": [
+      [
+        "L’agence peut-elle saisir les biens ?",
+        "Non. Seul un commissaire de justice peut procéder à une saisie."
+      ],
+      [
+        "Faut-il une créance établie ?",
+        "Un titre facilite la démarche, mais un motif légitime documenté suffit pour une recherche."
+      ]
+    ],
+    "liens": [
+      11,
+      16,
+      15
+    ]
+  },
+  {
+    "id": 13,
+    "titre": "Enquête de moralité",
+    "slug": "enquete-de-moralite",
+    "seo": "Enquête de moralité | Détective privé à Nîmes",
+    "description": "Vérifier la fiabilité d’une personne avant de lui accorder votre confiance : enquête licite et rapport factuel.",
+    "intro": "Avant de confier un bien, un projet ou sa famille à quelqu’un, il est légitime de vérifier ce qu’on sait de lui. L’enquête de moralité confronte ce qui est dit à ce qui est constatable.",
+    "cas": [
+      "Un futur associé, locataire ou collaborateur vous inspire des doutes.",
+      "Une relation de confiance s’installe vite et vous inquiète.",
+      "Vous voulez vérifier la cohérence d’un parcours annoncé."
+    ],
+    "actions": [
+      "Vérifier les déclarations sur le parcours et les activités.",
+      "Relever des contradictions factuelles.",
+      "Recueillir des informations publiques et licites.",
+      "Remettre un rapport sans jugement de valeur."
+    ],
+    "limite": "L’agence n’a pas accès au casier judiciaire et ne collecte pas de données sensibles sans fondement légitime.",
+    "faq": [
+      [
+        "La personne vérifiée est-elle informée ?",
+        "L’agence ne la contacte pas. Les recherches se font dans la discrétion."
+      ],
+      [
+        "Peut-on vérifier n’importe qui ?",
+        "Non : un motif légitime est exigé, et l’agence refuse toute demande motivée par la malveillance."
+      ]
+    ],
+    "liens": [
+      3,
+      28,
+      29
+    ]
+  },
+  {
+    "id": 14,
+    "titre": "Contre-enquête pénale",
+    "slug": "contre-enquete-penale",
+    "seo": "Contre-enquête pénale | Détective privé à Nîmes",
+    "description": "Complément d’enquête privée pour la défense ou pour une victime : témoins, contradictions, pistes oubliées.",
+    "intro": "Dans une affaire pénale, la défense comme la victime peuvent avoir besoin d’éléments que l’enquête officielle n’a pas explorés. La contre-enquête privée apporte un regard complémentaire, en lien avec l’avocat.",
+    "cas": [
+      "Vous êtes mis en cause et pensez que des pistes ont été négligées.",
+      "Vous êtes victime et souhaitez retrouver des témoins ou des preuves.",
+      "Un avocat cherche à vérifier la cohérence des éléments du dossier."
+    ],
+    "actions": [
+      "Retrouver et recueillir des témoignages.",
+      "Vérifier la cohérence des informations disponibles.",
+      "Explorer des pistes complémentaires.",
+      "Rendre un rapport à destination de l’avocat."
+    ],
+    "limite": "L’agence agit en complément et en coordination avec l’avocat, jamais en concurrence avec la police ou la justice. Elle ne perturbe pas une enquête en cours et ne fait pression sur aucun témoin.",
+    "faq": [
+      [
+        "L’agence peut-elle intervenir pendant une instruction ?",
+        "Seulement en lien avec l’avocat de son mandant et dans le respect de la procédure."
+      ],
+      [
+        "Peut-on rouvrir une affaire jugée ?",
+        "Seules des conditions légales strictes le permettent ; l’avocat apprécie si les éléments recueillis justifient une démarche."
+      ]
+    ],
+    "liens": [
+      17,
+      31,
+      8
+    ]
+  },
+  {
+    "id": 15,
+    "titre": "Recherche de personnes",
+    "slug": "recherche-de-personnes",
+    "seo": "Recherche de personnes | Détective privé à Nîmes",
+    "description": "Personne perdue de vue, parent disparu, filiation à établir : recherches méthodiques et discrètes. Devis gratuit.",
+    "intro": "Retrouver un proche perdu de vue, un membre de la famille, un ancien associé ou une personne dont la filiation vous préoccupe demande des recherches méthodiques que les démarches personnelles ne permettent pas toujours.",
+    "cas": [
+      "Vos propres recherches n’ont rien donné.",
+      "Vous cherchez un parent biologique, un ancien ami ou un héritier.",
+      "Une personne a quitté son domicile sans prévenir."
+    ],
+    "actions": [
+      "Recouper des informations documentaires et des données publiques.",
+      "Mener des vérifications de terrain.",
+      "Retrouver l’adresse actuelle quand le motif est légitime.",
+      "Proposer de transmettre votre message si la personne souhaite rester discrète."
+    ],
+    "limite": "En cas de disparition inquiétante, contactez d’abord la police ou la gendarmerie (17 ou 112). L’agence ne remet pas de coordonnées sans fondement légitime.",
+    "faq": [
+      [
+        "La personne retrouvée sera-t-elle contrainte de me parler ?",
+        "Non. Elle reste libre ; l’agence peut seulement lui transmettre votre demande."
+      ],
+      [
+        "Combien de temps durent les recherches ?",
+        "Cela varie selon les informations de départ ; le devis précise une première estimation."
+      ]
+    ],
+    "liens": [
+      16,
+      10,
+      12
+    ]
+  },
+  {
+    "id": 16,
+    "titre": "Recherche et vérification d’adresse",
+    "slug": "recherche-d-adresse",
+    "seo": "Recherche d’adresse | Détective privé à Nîmes",
+    "description": "Retrouver ou vérifier l’adresse d’une personne pour une démarche légitime. Recherche documentaire et de terrain.",
+    "intro": "Une adresse obsolète bloque une assignation, un recouvrement ou un courrier important. L’agence confirme une domiciliation ou retrouve l’adresse actuelle d’une personne, lorsque le motif est légitime.",
+    "cas": [
+      "Un acte de justice n’a pas pu être remis.",
+      "Vous devez notifier une décision ou un courrier recommandé.",
+      "Vous doutez de la réalité d’une domiciliation annoncée."
+    ],
+    "actions": [
+      "Vérifier une domiciliation sur place.",
+      "Rechercher l’adresse actuelle d’une personne.",
+      "Confirmer la résidence ou le lieu de travail.",
+      "Remettre un rapport vérifié."
+    ],
+    "limite": "Chaque demande est examinée. L’agence refuse de localiser une personne si cela peut l’exposer à un danger, notamment en cas de violences.",
+    "faq": [
+      [
+        "Combien coûte une recherche d’adresse ?",
+        "Le prix dépend de la difficulté et des délais ; il est précisé dans le devis gratuit."
+      ],
+      [
+        "La personne sera-t-elle informée ?",
+        "Non, les recherches sont menées discrètement."
+      ]
+    ],
+    "liens": [
+      15,
+      12,
+      4
+    ]
+  },
+  {
+    "id": 17,
+    "titre": "Recherche de témoins",
+    "slug": "recherche-de-temoins",
+    "seo": "Recherche de témoins | Détective privé à Nîmes",
+    "description": "Accident, litige, agression : retrouver des témoins et recueillir leurs déclarations, en lien avec votre avocat.",
+    "intro": "Un témoin peut changer l’issue d’un dossier, mais il est souvent difficile à retrouver, parfois des mois plus tard. L’agence identifie les personnes présentes et recueille leur déclaration.",
+    "cas": [
+      "Un accident ou un incident s’est produit devant des passants.",
+      "Un fait contesté a eu lieu en public ou en entreprise.",
+      "Votre avocat a besoin d’attestations."
+    ],
+    "actions": [
+      "Identifier des témoins par enquête de voisinage ou de terrain.",
+      "Les contacter avec discrétion et courtoisie.",
+      "Recueillir leur déclaration, sans pression ni orientation.",
+      "Les transmettre à votre avocat."
+    ],
+    "limite": "Un témoin reste libre de parler ou non. Une attestation produite en justice doit respecter les formes prévues à l’article 202 du Code de procédure civile ; votre avocat vous guide sur ce point.",
+    "faq": [
+      [
+        "Un témoin peut-il refuser ?",
+        "Oui, personne n’est contraint de répondre à l’agence."
+      ],
+      [
+        "Les déclarations ont-elles la même valeur qu’un témoignage devant le juge ?",
+        "Le juge apprécie librement chaque élément produit."
+      ]
+    ],
+    "liens": [
+      14,
+      21,
+      19
+    ]
+  },
+  {
+    "id": 18,
+    "titre": "Contrôle d’emploi du temps",
+    "slug": "controle-d-emploi-du-temps",
+    "seo": "Contrôle d’emploi du temps | Détective privé Nîmes",
+    "description": "Vérifier discrètement les déplacements et activités déclarés d’une personne, pour un motif légitime. Devis gratuit.",
+    "intro": "Quand les horaires et les explications d’un proche ou d’un collaborateur ne collent pas, un contrôle d’emploi du temps compare ce qui est déclaré à ce qui est observable.",
+    "cas": [
+      "Les déplacements d’une personne semblent différer de ce qu’elle annonce.",
+      "Vous soupçonnez une activité non déclarée pendant certaines plages horaires.",
+      "Un motif précis justifie de vérifier un planning."
+    ],
+    "actions": [
+      "Observer les déplacements sur la voie publique.",
+      "Relever les heures et les lieux fréquentés.",
+      "Confronter ces constats aux déclarations.",
+      "Consigner le tout dans un rapport horodaté."
+    ],
+    "limite": "Un motif légitime est exigé. L’agence refuse toute surveillance assimilable à du harcèlement ou à de la traque, et reste dans les lieux publics.",
+    "faq": [
+      [
+        "Peut-on surveiller quelqu’un sans raison ?",
+        "Non. Le motif doit être légitime et la mesure proportionnée."
+      ],
+      [
+        "La surveillance dure-t-elle longtemps ?",
+        "Le devis fixe un nombre d’heures, ajusté si la mission l’exige et avec votre accord."
+      ]
+    ],
+    "liens": [
+      13,
+      30,
+      1
+    ]
+  },
+  {
+    "id": 19,
+    "titre": "Atteintes aux biens",
+    "slug": "atteintes-aux-biens",
+    "seo": "Vol, dégradations, recel | Détective privé Nîmes",
+    "description": "Vol, dégradation ou recel : l’agence recherche l’auteur et réunit les éléments utiles à votre plainte. Devis gratuit.",
+    "intro": "Un vol, des dégradations répétées ou un recel laissent des victimes démunies quand l’auteur reste inconnu. L’agence réunit des éléments concrets pour identifier les responsables et nourrir votre dossier.",
+    "cas": [
+      "Les faits se répètent et l’auteur n’est pas identifié.",
+      "Vous soupçonnez quelqu’un de votre entourage.",
+      "Une plainte déposée n’a pas abouti faute d’éléments."
+    ],
+    "actions": [
+      "Mener une enquête de voisinage et de terrain.",
+      "Observer les lieux concernés aux moments utiles.",
+      "Rechercher la trace de biens volés mis en vente.",
+      "Remettre un rapport à joindre à votre plainte."
+    ],
+    "limite": "Un système de vidéosurveillance obéit à des règles strictes (information des personnes, aucune captation de la voie publique ni de la propriété voisine). L’agence ne met en œuvre aucun moyen illégal.",
+    "faq": [
+      [
+        "Faut-il porter plainte d’abord ?",
+        "C’est conseillé : le rapport vient compléter la plainte, il ne la remplace pas."
+      ],
+      [
+        "Peut-on retrouver un objet volé ?",
+        "Parfois, par des recherches sur les circuits de revente, sans garantie."
+      ]
+    ],
+    "liens": [
+      21,
+      17,
+      23
+    ]
+  },
+  {
+    "id": 20,
+    "titre": "Vérification d’identité et usurpation d’identité",
+    "slug": "verification-et-usurpation-d-identite",
+    "seo": "Vérification et usurpation d’identité | Nîmes",
+    "description": "Identité douteuse, documents suspects, usurpation : l’agence vérifie et documente, pour particuliers et entreprises.",
+    "intro": "Une identité incertaine, des documents suspects ou une usurpation exposent à la fraude. Vérifier qui se cache réellement derrière un interlocuteur évite des pertes parfois irréparables.",
+    "cas": [
+      "Un interlocuteur ne présente aucune garantie sur son identité.",
+      "Votre identité a été utilisée pour ouvrir un contrat ou un compte.",
+      "Des documents paraissent falsifiés."
+    ],
+    "actions": [
+      "Vérifier la cohérence des informations d’identité.",
+      "Détecter des anomalies sur les documents présentés.",
+      "Retracer des usages frauduleux de votre identité.",
+      "Consigner le tout dans un rapport pour vos démarches."
+    ],
+    "limite": "L’usurpation d’identité est un délit (article 226-4-1 du Code pénal). La plainte reste indispensable ; le rapport l’étaye. L’agence n’accède à aucun fichier officiel non public.",
+    "faq": [
+      [
+        "Que faire si mon identité est usurpée ?",
+        "Déposez plainte, prévenez les organismes concernés et conservez les preuves. L’agence peut ensuite aider à remonter le fil."
+      ],
+      [
+        "L’agence peut-elle vérifier un diplôme ou un document ?",
+        "Elle peut vérifier leur cohérence et contacter les émetteurs lorsque c’est possible."
+      ]
+    ],
+    "liens": [
+      8,
+      28,
+      13
+    ]
+  },
+  {
+    "id": 21,
+    "titre": "Trouble de voisinage",
+    "slug": "trouble-de-voisinage",
+    "seo": "Trouble de voisinage | Détective privé à Nîmes",
+    "description": "Bruits, dégradations, empiétements répétés : l’agence documente les nuisances et identifie l’auteur. Devis gratuit.",
+    "intro": "Bruits répétés, dégradations, empiétements : un trouble de voisinage devient insupportable quand on ne peut ni l’attribuer à quelqu’un ni le prouver. L’agence en établit la réalité, la fréquence et l’origine.",
+    "cas": [
+      "Les nuisances durent depuis plusieurs semaines.",
+      "L’auteur nie ou reste introuvable.",
+      "Un syndic, un bailleur ou une copropriété doit agir."
+    ],
+    "actions": [
+      "Constater la fréquence et les horaires des nuisances.",
+      "Identifier l’origine des troubles.",
+      "Recueillir des photographies ou autres éléments licites.",
+      "Rédiger un rapport pour une démarche amiable ou judiciaire."
+    ],
+    "limite": "Une tentative amiable (courrier, conciliateur de justice) est souvent attendue avant un procès. Un constat de commissaire de justice peut compléter le rapport.",
+    "faq": [
+      [
+        "Qu’est-ce qu’un trouble anormal de voisinage ?",
+        "Une nuisance qui dépasse les inconvénients normaux du voisinage ; le juge l’apprécie au cas par cas."
+      ],
+      [
+        "L’agence intervient-elle pour un syndic ou un bailleur ?",
+        "Oui, pour tout titulaire d’un intérêt légitime."
+      ]
+    ],
+    "liens": [
+      22,
+      19,
+      17
+    ]
+  },
+  {
+    "id": 22,
+    "titre": "Contentieux immobilier",
+    "slug": "contentieux-immobilier",
+    "seo": "Contentieux immobilier | Détective privé à Nîmes",
+    "description": "Sous-location cachée, loyers impayés, occupation sans titre : l’agence vérifie la réalité de l’occupation.",
+    "intro": "Loyers impayés, sous-location non autorisée, dégradations, occupation sans droit : un bailleur ou un propriétaire a besoin de faits précis pour défendre son bien.",
+    "cas": [
+      "Vous soupçonnez qu’un locataire sous-loue votre logement.",
+      "Le locataire est parti sans prévenir.",
+      "Des dégradations sont signalées."
+    ],
+    "actions": [
+      "Vérifier la réalité de l’occupation du logement.",
+      "Rechercher des indices de sous-location, notamment dans des annonces publiques.",
+      "Documenter des dégradations visibles depuis l’extérieur.",
+      "Retrouver un locataire parti."
+    ],
+    "limite": "L’agence n’entre jamais dans un logement sans l’accord de l’occupant. Un constat à l’intérieur relève d’un commissaire de justice.",
+    "faq": [
+      [
+        "Comment prouver une sous-location ?",
+        "Par la réunion de faits concordants : présence d’autres occupants, annonces, fréquentation. Le juge apprécie."
+      ],
+      [
+        "Peut-on vérifier l’état d’un logement ?",
+        "De l’extérieur seulement ; pour l’intérieur, il faut un commissaire de justice."
+      ]
+    ],
+    "liens": [
+      21,
+      12,
+      16
+    ]
+  },
+  {
+    "id": 23,
+    "titre": "Vol et fraude interne",
+    "slug": "vol-et-fraude-interne",
+    "seo": "Vol et fraude interne en entreprise | Détective Nîmes",
+    "description": "Vols, coulage de marchandises, fausses notes de frais : l’agence identifie les responsables avec discrétion.",
+    "intro": "Stocks qui disparaissent, notes de frais douteuses, détournements : la fraude interne est difficile à détecter, d’autant que son auteur connaît souvent les failles de l’entreprise. L’agence établit les faits avant toute décision.",
+    "cas": [
+      "Des pertes de stock ou de caisse restent inexpliquées.",
+      "Des dépenses ou des factures paraissent fictives.",
+      "Vous soupçonnez un salarié ou un prestataire sans preuve."
+    ],
+    "actions": [
+      "Analyser les circuits et repérer les failles.",
+      "Observer les comportements suspects dans le respect de la loi.",
+      "Identifier les auteurs et les éventuelles complicités.",
+      "Remettre un rapport circonstancié pour la suite à donner."
+    ],
+    "limite": "Tout dispositif de contrôle des salariés doit respecter le droit du travail et le RGPD. L’agence examine la licéité de la méthode avant de s’engager.",
+    "faq": [
+      [
+        "Le rapport permet-il de sanctionner un salarié ?",
+        "Il éclaire la décision de l’employeur ; la procédure disciplinaire ou judiciaire reste soumise au droit et à l’appréciation du juge."
+      ],
+      [
+        "Faut-il prévenir les équipes ?",
+        "Non, la discrétion est au cœur de la mission, pour éviter la destruction de preuves."
+      ]
+    ],
+    "liens": [
+      19,
+      26,
+      31
+    ]
+  },
+  {
+    "id": 24,
+    "titre": "Travail dissimulé et cumul d’emplois",
+    "slug": "travail-dissimule-et-cumul-d-emplois",
+    "seo": "Travail dissimulé et cumul d’emplois | Nîmes",
+    "description": "Activité parallèle non déclarée d’un salarié ou d’un prestataire : vérifications discrètes pour l’employeur.",
+    "intro": "Un salarié qui travaille ailleurs en parallèle ou une activité exercée sans déclaration peut léser l’entreprise : manquement à l’obligation de loyauté, dépassement de la durée maximale de travail, concurrence indirecte.",
+    "cas": [
+      "Un salarié semble exercer un autre emploi sur son temps de travail.",
+      "Un prestataire travaille sans déclaration.",
+      "Des éléments laissent supposer une activité parallèle."
+    ],
+    "actions": [
+      "Vérifier la réalité d’une activité professionnelle parallèle.",
+      "Documenter les horaires et les lieux concernés.",
+      "Rechercher des informations accessibles par des sources licites.",
+      "Remettre un rapport pour éclairer l’employeur."
+    ],
+    "limite": "Une observation en dehors du temps et du lieu de travail doit rester proportionnée au but poursuivi. L’agence évalue chaque demande avant de l’accepter.",
+    "faq": [
+      [
+        "Un salarié a-t-il le droit de cumuler deux emplois ?",
+        "Oui, sous réserve de respecter son obligation de loyauté, les durées maximales de travail et son contrat."
+      ],
+      [
+        "À quoi sert le rapport ?",
+        "À éclairer l’employeur et son avocat avant toute décision."
+      ]
+    ],
+    "liens": [
+      25,
+      27,
+      30
+    ]
+  },
+  {
+    "id": 25,
+    "titre": "Arrêt maladie abusif",
+    "slug": "arret-maladie-abusif",
+    "seo": "Arrêt maladie abusif | Détective privé à Nîmes",
+    "description": "Activité incompatible avec un arrêt de travail : l’agence vérifie les faits, dans le respect de la vie privée.",
+    "intro": "Un arrêt de travail relève du secret médical, mais une activité manifestement incompatible avec cet arrêt, ou une activité parallèle, peut justifier des vérifications. L’agence établit les faits sans jamais s’intéresser à la santé.",
+    "cas": [
+      "Un salarié en arrêt est vu à une activité professionnelle.",
+      "Les arrêts se répètent de façon troublante.",
+      "Vous voulez vérifier une activité parallèle déclarée par un tiers."
+    ],
+    "actions": [
+      "Constater une activité incompatible depuis la voie publique.",
+      "Vérifier l’existence d’un emploi parallèle.",
+      "Dater et horodater les constatations.",
+      "Rédiger un rapport mesuré et objectif."
+    ],
+    "limite": "L’agence ne cherche jamais à connaître la maladie. Seule l’activité exercée l’intéresse. Une contre-visite médicale patronale peut être possible selon votre convention collective : votre avocat vous guide.",
+    "faq": [
+      [
+        "Peut-on filmer un salarié en arrêt ?",
+        "Non sans précaution : la vie privée est protégée. L’agence limite ses constatations à ce qui est visible d’un lieu public et utile au dossier."
+      ],
+      [
+        "Que faire du rapport ?",
+        "Le soumettre à votre avocat avant toute décision."
+      ]
+    ],
+    "liens": [
+      24,
+      32,
+      31
+    ]
+  },
+  {
+    "id": 26,
+    "titre": "Fraude à l’assurance",
+    "slug": "fraude-a-l-assurance",
+    "seo": "Fraude à l’assurance | Détective privé à Nîmes",
+    "description": "Sinistre simulé, dommages exagérés, fausse déclaration : enquête pour assureurs et assurés victimes de fraude.",
+    "intro": "Un sinistre simulé, un préjudice exagéré ou une fausse déclaration coûtent cher aux assureurs et à tous leurs assurés. L’agence vérifie les faits avant paiement ou contestation.",
+    "cas": [
+      "Les circonstances d’un sinistre paraissent incohérentes.",
+      "Un dommage corporel semble contesté par des constats.",
+      "Une indemnisation paraît disproportionnée."
+    ],
+    "actions": [
+      "Vérifier la cohérence des déclarations.",
+      "Enquêter sur les circonstances d’un accident ou d’un sinistre.",
+      "Rechercher des bénéficiaires de contrats d’assurance.",
+      "Remettre un rapport au mandant."
+    ],
+    "limite": "L’agence n’a pas accès aux dossiers médicaux. Elle ne remet que des constatations licites et factuelles.",
+    "faq": [
+      [
+        "Qui peut demander cette mission ?",
+        "Un assureur, un expert ou un assuré qui souhaite défendre ses droits."
+      ],
+      [
+        "L’agence tranche-t-elle sur le caractère frauduleux ?",
+        "Non. Elle établit des faits ; la qualification relève de l’assureur ou du juge."
+      ]
+    ],
+    "liens": [
+      23,
+      8,
+      31
+    ]
+  },
+  {
+    "id": 27,
+    "titre": "Concurrence déloyale",
+    "slug": "concurrence-deloyale",
+    "seo": "Concurrence déloyale | Détective privé à Nîmes",
+    "description": "Détournement de clientèle, débauchage, dénigrement : l’agence documente les pratiques déloyales.",
+    "intro": "Détournement de clientèle, dénigrement, débauchage abusif, parasitisme : la concurrence déloyale fragilise une entreprise et sa réputation. Il faut des faits pour faire cesser les agissements et demander réparation.",
+    "cas": [
+      "Un ancien salarié travaille pour un concurrent malgré une clause.",
+      "Un concurrent copie votre offre ou dénigre votre société.",
+      "Des clients partent sans explication."
+    ],
+    "actions": [
+      "Documenter les pratiques déloyales.",
+      "Vérifier une activité concurrente d’un ancien salarié.",
+      "Rechercher des éléments en sources ouvertes.",
+      "Remettre un rapport à votre avocat."
+    ],
+    "limite": "Pour des constats sur Internet, un commissaire de justice offre une sécurité supplémentaire. L’agence travaille en lien avec lui si nécessaire.",
+    "faq": [
+      [
+        "Qu’est-ce que le parasitisme ?",
+        "Profiter indûment de la notoriété ou du savoir-faire d’autrui, sans engager d’efforts équivalents."
+      ],
+      [
+        "Une clause de non-concurrence est-elle toujours valable ?",
+        "Elle doit respecter des conditions précises ; votre avocat en vérifie la validité."
+      ]
+    ],
+    "liens": [
+      23,
+      29,
+      24
+    ]
+  },
+  {
+    "id": 28,
+    "titre": "Vérification de CV avant embauche",
+    "slug": "verification-de-cv",
+    "seo": "Vérification de CV avant embauche | Détective Nîmes",
+    "description": "Diplômes, expériences, fonctions : vérifier la sincérité d’un CV avant un recrutement stratégique.",
+    "intro": "Un diplôme gonflé, une fonction surévaluée, une expérience inventée : certaines inexactitudes ont des conséquences lourdes, surtout pour un poste à responsabilité. L’agence vérifie la cohérence d’un parcours.",
+    "cas": [
+      "Vous recrutez un cadre ou un poste sensible.",
+      "Un candidat présente un parcours très flatteur sans justificatif.",
+      "Un futur dirigeant va accéder à des informations confidentielles."
+    ],
+    "actions": [
+      "Vérifier les diplômes auprès des établissements concernés.",
+      "Contrôler les expériences auprès d’anciens employeurs lorsque c’est possible.",
+      "Recouper les informations publiques cohérentes.",
+      "Remettre un rapport objectif."
+    ],
+    "limite": "Les vérifications se limitent à ce qui est utile à l’emploi, et le candidat doit être informé des méthodes de recrutement employées. Votre juriste ou avocat peut vous conseiller.",
+    "faq": [
+      [
+        "Peut-on tout vérifier sur un candidat ?",
+        "Non : seules les informations nécessaires à apprécier sa capacité à tenir le poste sont admises."
+      ],
+      [
+        "Combien de temps dure la vérification ?",
+        "Quelques jours en général, selon la réactivité des établissements."
+      ]
+    ],
+    "liens": [
+      13,
+      29,
+      20
+    ]
+  },
+  {
+    "id": 29,
+    "titre": "Vérification de partenaires et diligences avant contrat",
+    "slug": "verification-de-partenaires",
+    "seo": "Vérification de partenaires | Détective privé Nîmes",
+    "description": "Due diligence avant contrat : situation, dirigeants et fiabilité d’un fournisseur, associé ou client.",
+    "intro": "Avant de signer avec un fournisseur, un associé ou un gros client, mieux vaut savoir à qui l’on a affaire. L’agence vérifie la situation de l’entreprise, de ses dirigeants et de son environnement.",
+    "cas": [
+      "Vous préparez un contrat important.",
+      "Un partenaire demande un acompte élevé.",
+      "Une société sans historique vous démarche."
+    ],
+    "actions": [
+      "Vérifier l’existence réelle et l’activité de l’entreprise.",
+      "Rechercher les dirigeants, les mandats et les litiges publics.",
+      "Évaluer la solvabilité apparente.",
+      "Remettre un rapport pour décider."
+    ],
+    "limite": "L’agence n’accède qu’aux informations accessibles légalement. Le rapport éclaire un choix, il ne remplace pas l’audit comptable ou juridique.",
+    "faq": [
+      [
+        "Est-ce utile pour une petite entreprise ?",
+        "Oui, les fraudes touchent des sociétés de toute taille."
+      ],
+      [
+        "Que se passe-t-il si une alerte est relevée ?",
+        "Vous décidez avec votre avocat ou votre expert-comptable de la suite à donner."
+      ]
+    ],
+    "liens": [
+      11,
+      28,
+      8
+    ]
+  },
+  {
+    "id": 30,
+    "titre": "Contrôle des salariés itinérants",
+    "slug": "controle-des-salaries-itinerants",
+    "seo": "Contrôle de salariés itinérants | Détective Nîmes",
+    "description": "Commerciaux et salariés en déplacement : vérifier l’emploi du temps réel, dans un cadre proportionné.",
+    "intro": "Un commercial ou un technicien en déplacement travaille sans supervision directe. Quand l’activité déclarée paraît incohérente avec l’activité réelle, l’agence vérifie les faits avec mesure.",
+    "cas": [
+      "Les tournées déclarées ne correspondent pas aux résultats.",
+      "Des horaires ou des frais de déplacement semblent injustifiés.",
+      "Vous soupçonnez une activité parallèle sur le temps de travail."
+    ],
+    "actions": [
+      "Observer les déplacements pendant le temps de travail.",
+      "Vérifier la réalité des rendez-vous annoncés.",
+      "Confronter les constats aux déclarations.",
+      "Remettre un rapport horodaté."
+    ],
+    "limite": "La surveillance d’un salarié doit respecter la vie privée et la proportionnalité. La géolocalisation d’un véhicule de service obéit à des règles propres : votre avocat ou la CNIL peuvent vous guider.",
+    "faq": [
+      [
+        "Peut-on suivre un salarié hors temps de travail ?",
+        "En principe non ; l’enquête porte sur son temps de travail et sa mission."
+      ],
+      [
+        "Faut-il informer le salarié ?",
+        "Certains dispositifs imposent une information ; l’agence vous aide à identifier le cadre applicable."
+      ]
+    ],
+    "liens": [
+      24,
+      18,
+      25
+    ]
+  },
+  {
+    "id": 31,
+    "titre": "Assistance aux avocats",
+    "slug": "assistance-aux-avocats",
+    "seo": "Assistance aux avocats | Détective privé à Nîmes",
+    "description": "Enquête de terrain au service d’un dossier : recherche de preuves, de témoins et d’informations pour avocats.",
+    "intro": "Une argumentation juridique solide a besoin de faits établis. L’agence apporte aux avocats un appui opérationnel pour retrouver des témoins, vérifier des informations et réunir des éléments factuels. Notre formation en droit nous permet de parler le langage du dossier.",
+    "cas": [
+      "Un dossier manque d’éléments factuels.",
+      "Un témoin ou une partie reste introuvable.",
+      "Une information doit être vérifiée sur le terrain."
+    ],
+    "actions": [
+      "Rechercher personnes, témoins et informations.",
+      "Documenter une situation litigieuse.",
+      "Préparer l’intervention d’un commissaire de justice si nécessaire.",
+      "Remettre des éléments organisés et exploitables."
+    ],
+    "limite": "L’avocat reste maître de sa stratégie. L’agence ne donne aucun conseil juridique et agit sur mandat de l’avocat ou de son client, dans le respect du secret professionnel.",
+    "faq": [
+      [
+        "Comment un cabinet peut-il mandater l’agence ?",
+        "Par un échange confidentiel puis un mandat précisant l’objet, la durée et la facturation."
+      ],
+      [
+        "Les honoraires sont-ils refacturables au client ?",
+        "Le cabinet en décide ; l’agence adresse le devis au mandant désigné."
+      ]
+    ],
+    "liens": [
+      14,
+      17,
+      27
+    ]
+  },
+  {
+    "id": 32,
+    "titre": "Arrêt de travail abusif d’un agent",
+    "slug": "arret-de-travail-abusif-d-un-agent",
+    "seo": "Arrêt de travail abusif d’un agent | Détective Nîmes",
+    "description": "Collectivités et administrations : vérifier une activité incompatible avec l’arrêt de travail d’un agent.",
+    "intro": "Un arrêt de travail peut soulever des interrogations quand l’employeur public constate des éléments laissant supposer une activité incompatible. Avant toute décision, des vérifications objectives s’imposent.",
+    "cas": [
+      "Un agent en arrêt est vu à une activité professionnelle.",
+      "Les arrêts se répètent sans explication.",
+      "Une activité privée parallèle est soupçonnée."
+    ],
+    "actions": [
+      "Constater une activité incompatible depuis la voie publique.",
+      "Vérifier l’existence d’une activité parallèle.",
+      "Dater et horodater les constatations.",
+      "Remettre un rapport à l’autorité employeur."
+    ],
+    "limite": "L’agence ne s’intéresse ni à la pathologie ni au dossier médical. La décision revient à l’autorité compétente, dans le respect des droits de l’agent et des procédures applicables.",
+    "faq": [
+      [
+        "L’administration peut-elle contrôler elle-même un arrêt ?",
+        "Elle dispose de moyens propres, comme la contre-visite médicale ; l’agence intervient en complément, sur l’activité."
+      ],
+      [
+        "Le rapport peut-il fonder une sanction ?",
+        "Il éclaire la décision ; la procédure disciplinaire reste soumise au droit applicable."
+      ]
+    ],
+    "liens": [
+      33,
+      25,
+      31
+    ]
+  },
+  {
+    "id": 33,
+    "titre": "Cumul d’emplois d’un agent public",
+    "slug": "cumul-d-emplois-d-un-agent",
+    "seo": "Cumul d’emplois d’un agent public | Détective Nîmes",
+    "description": "Activité privée non autorisée d’un agent : vérifier la réalité d’un cumul et documenter les faits.",
+    "intro": "Le cumul d’activités d’un agent public est strictement encadré, et certaines activités privées lucratives sont soumises à autorisation ou interdites. Quand un manquement est suspecté, il faut établir les faits.",
+    "cas": [
+      "Un agent semble exercer une activité privée non déclarée.",
+      "Des éléments laissent supposer une activité concurrente.",
+      "Une enquête administrative interne demande des vérifications."
+    ],
+    "actions": [
+      "Vérifier l’existence d’une activité complémentaire.",
+      "Documenter les circonstances de son exercice.",
+      "Rechercher des informations accessibles par des sources licites.",
+      "Remettre un rapport à l’employeur."
+    ],
+    "limite": "Les règles dépendent du statut de l’agent et de la nature de l’activité. Votre service juridique qualifie le manquement ; l’agence établit seulement les faits.",
+    "faq": [
+      [
+        "Un agent peut-il exercer une activité privée ?",
+        "Sous conditions et parfois avec autorisation ; votre service juridique vous renseigne selon le statut."
+      ],
+      [
+        "À qui s’adresse cette mission ?",
+        "Aux collectivités, administrations et établissements publics."
+      ]
+    ],
+    "liens": [
+      32,
+      24,
+      31
+    ]
+  },
+  {
+    "id": 34,
+    "titre": "Dépôts sauvages de déchets",
+    "slug": "depots-sauvages-de-dechets",
+    "seo": "Dépôts sauvages de déchets | Détective privé Nîmes",
+    "description": "Communes, entreprises, particuliers : identifier les auteurs de dépôts sauvages et documenter les faits.",
+    "intro": "Un terrain devenu décharge coûte cher à nettoyer et pollue durablement. Identifier les responsables est essentiel pour obtenir réparation et décourager de nouveaux dépôts.",
+    "cas": [
+      "Les dépôts se répètent au même endroit.",
+      "Un site est utilisé la nuit ou le week-end.",
+      "Un déchet porte des indices sur son origine."
+    ],
+    "actions": [
+      "Observer le site aux moments utiles.",
+      "Rechercher l’origine des déchets.",
+      "Identifier les auteurs et les véhicules concernés.",
+      "Rendre un rapport pour une démarche administrative ou pénale."
+    ],
+    "limite": "Tout dispositif de captation d’images est soumis à des règles strictes (information du public, proportionnalité). L’agence vous aide à identifier le cadre applicable.",
+    "faq": [
+      [
+        "Qui peut demander cette mission ?",
+        "Une commune, une entreprise, un propriétaire ou une association."
+      ],
+      [
+        "Que fait-on du rapport ?",
+        "Il accompagne un signalement, une plainte ou une procédure administrative."
+      ]
+    ],
+    "liens": [
+      19,
+      21,
+      35
+    ]
+  },
+  {
+    "id": 35,
+    "titre": "Maltraitance animale",
+    "slug": "maltraitance-animale",
+    "seo": "Maltraitance animale | Détective privé à Nîmes",
+    "description": "Particuliers et associations : documenter des faits de maltraitance animale pour un signalement ou une plainte.",
+    "intro": "Violences, privations de nourriture ou de soins, détention inadaptée, abandon : la maltraitance animale se cache souvent derrière une porte close. L’agence réunit des constatations pour appuyer un signalement.",
+    "cas": [
+      "Un animal paraît mal nourri ou délaissé.",
+      "Des témoins signalent des violences répétées.",
+      "Une association prépare un dossier de signalement."
+    ],
+    "actions": [
+      "Conduire une enquête de voisinage.",
+      "Observer les lieux depuis l’extérieur.",
+      "Rechercher des informations sur le détenteur.",
+      "Rendre un rapport transmissible aux autorités."
+    ],
+    "limite": "Les sévices graves et actes de cruauté envers un animal sont réprimés par l’article 521-1 du Code pénal. Face à un danger immédiat, contactez la police, la gendarmerie ou une association de protection animale. L’agence ne saisit ni ne retire aucun animal.",
+    "faq": [
+      [
+        "L’agence peut-elle faire saisir un animal ?",
+        "Non. Seules les autorités compétentes peuvent le faire, sur la base d’un signalement documenté."
+      ],
+      [
+        "Un particulier peut-il demander cette mission ?",
+        "Oui, comme une association de protection animale."
+      ]
+    ],
+    "liens": [
+      34,
+      17,
+      19
+    ]
+  },
+  {
+    "id": 36,
+    "titre": "Surveillance de mineurs",
+    "slug": "surveillance-de-mineurs",
+    "seo": "Surveillance d’un mineur à Nîmes | Détective privé",
+    "description": "Inquiétude pour un enfant ou un adolescent ? Une enquête encadrée, à la demande du titulaire de l’autorité parentale. Devis gratuit.",
+    "intro": "Quand un parent s’inquiète pour son enfant (fréquentations, mise en danger, fugues), l’agence peut vérifier les faits de manière discrète et encadrée. Nous intervenons uniquement à la demande du titulaire de l’autorité parentale, pour son propre enfant mineur.",
+    "cas": [
+      "Un changement brutal de comportement ou de fréquentations.",
+      "Des signes de mise en danger (influence, emprise, substances).",
+      "Des absences ou des fugues répétées."
+    ],
+    "actions": [
+      "Observer les déplacements et les fréquentations de l’enfant dans l’espace public.",
+      "Vérifier l’identité et l’environnement des personnes en contact avec lui.",
+      "Documenter les faits dans un rapport daté et circonstancié.",
+      "Vous orienter vers les professionnels adaptés (avocat, médecin, services compétents)."
+    ],
+    "limite": "Mandat accepté uniquement du parent titulaire de l’autorité parentale, jamais d’un tiers. Aucune intrusion dans les appareils ni les comptes de l’enfant.",
+    "faq": [
+      [
+        "Qui peut demander cette mission ?",
+        "Seul un titulaire de l’autorité parentale peut mandater l’agence pour son propre enfant mineur."
+      ],
+      [
+        "Le rapport peut-il servir en justice ?",
+        "Oui, selon les faits recueillis. Votre avocat apprécie l’intérêt de le produire."
+      ]
+    ],
+    "liens": [
+      37,
+      38,
+      5
+    ]
+  },
+  {
+    "id": 37,
+    "titre": "Cyber-investigation",
+    "slug": "cyber-investigation",
+    "seo": "Cyber-investigation à Nîmes | Agence de recherches privées",
+    "description": "Identifier l’origine d’une attaque, d’une usurpation ou d’une escroquerie en ligne, à partir de sources ouvertes. Devis gratuit.",
+    "intro": "L’agence mène des investigations numériques à partir de sources ouvertes et de traces légalement accessibles, afin d’établir des faits utilisables par votre avocat. Nous n’accédons à aucun compte ni appareil sans autorisation de son titulaire.",
+    "cas": [
+      "Une usurpation d’identité ou un faux profil.",
+      "Une escroquerie en ligne ou un faux site.",
+      "Une diffamation ou des contenus à documenter."
+    ],
+    "actions": [
+      "Recherches en sources ouvertes (OSINT) sur un profil, un site, un pseudonyme.",
+      "Recoupement et datation des éléments trouvés.",
+      "Constat des contenus par commissaire de justice.",
+      "Rapport structuré, remis à votre avocat."
+    ],
+    "limite": "Pas de piratage, de logiciel espion ni d’accès frauduleux : ces actes sont des infractions. L’identification d’un auteur anonyme relève ensuite de la justice.",
+    "faq": [
+      [
+        "Pouvez-vous identifier l’auteur d’un faux profil ?",
+        "Nous recherchons des indices en sources ouvertes, sans garantie d’identification."
+      ],
+      [
+        "Que faire des preuves ?",
+        "Faites constater les contenus importants par un commissaire de justice avant leur suppression."
+      ]
+    ],
+    "liens": [
+      38,
+      39,
+      41
+    ]
+  },
+  {
+    "id": 38,
+    "titre": "Harcèlement en ligne",
+    "slug": "harcelement-en-ligne",
+    "seo": "Harcèlement en ligne à Nîmes | Détective privé",
+    "description": "Messages, faux comptes, diffusion de contenus : documenter le harcèlement en ligne pour agir en justice. Devis gratuit.",
+    "intro": "Le harcèlement en ligne use et isole. Avant toute plainte, il faut des preuves solides et datées. L’agence rassemble et sécurise les éléments, et vous aide à constituer un dossier exploitable.",
+    "cas": [
+      "Des messages ou commentaires répétés et malveillants.",
+      "Des faux comptes ou des contenus diffusés à votre sujet.",
+      "Un harcèlement visant un mineur dont vous avez l’autorité parentale."
+    ],
+    "actions": [
+      "Recenser et dater les contenus.",
+      "Faire constater les éléments par un commissaire de justice.",
+      "Rechercher, en sources ouvertes, des indices sur l’origine des comptes.",
+      "Remettre un dossier à votre avocat pour une plainte."
+    ],
+    "limite": "L’agence documente ; elle ne se substitue ni aux forces de l’ordre ni à la justice, et ne contacte pas l’auteur. En cas de danger immédiat, contactez le 17 ; pour les mineurs, le 3018.",
+    "faq": [
+      [
+        "Faut-il porter plainte d’abord ?",
+        "Le dossier peut être préparé en parallèle du dépôt de plainte."
+      ],
+      [
+        "Peut-on effacer les contenus ?",
+        "Évitez toute suppression avant le constat des contenus."
+      ]
+    ],
+    "liens": [
+      37,
+      36,
+      20
+    ]
+  },
+  {
+    "id": 39,
+    "titre": "Fuite d’informations",
+    "slug": "fuite-d-informations",
+    "seo": "Fuite d’informations en entreprise | Détective privé à Nîmes",
+    "description": "Informations confidentielles divulguées ? Établir les faits et remonter à l’origine de la fuite, dans le respect du droit. Devis gratuit.",
+    "intro": "Une information stratégique se retrouve chez un concurrent ou sur la place publique. L’agence établit les faits de manière confidentielle, afin d’identifier l’origine probable de la fuite et de protéger l’entreprise.",
+    "cas": [
+      "Des données ou documents confidentiels retrouvés à l’extérieur.",
+      "Un soupçon de divulgation par un salarié ou un prestataire.",
+      "Une perte de marché ou de clients inexpliquée."
+    ],
+    "actions": [
+      "Cartographier qui a eu accès à l’information.",
+      "Rechercher des traces de diffusion en sources ouvertes.",
+      "Recouper les éléments et dater les faits.",
+      "Remettre un rapport à la direction et à son avocat."
+    ],
+    "limite": "Aucune surveillance des salariés en dehors du cadre légal (information préalable, proportionnalité). Pas d’accès aux messageries ni aux appareils sans cadre légal.",
+    "faq": [
+      [
+        "Peut-on prouver l’origine d’une fuite ?",
+        "Cela dépend des traces disponibles et des recoupements possibles."
+      ],
+      [
+        "Un salarié peut-il être sanctionné ?",
+        "La décision relève de l’employeur, avec son avocat."
+      ]
+    ],
+    "liens": [
+      40,
+      37,
+      27
+    ]
+  },
+  {
+    "id": 40,
+    "titre": "Espionnage industriel",
+    "slug": "espionnage-industriel",
+    "seo": "Espionnage industriel : protéger son entreprise | Nîmes",
+    "description": "Savoir-faire, offres, fichiers clients : détecter et documenter une captation illicite d’informations. Devis gratuit.",
+    "intro": "Le vol de savoir-faire, d’offres ou de fichiers clients peut fragiliser durablement une entreprise. L’agence documente les indices d’une captation illicite, de façon confidentielle, pour permettre à l’entreprise d’agir.",
+    "cas": [
+      "Un concurrent semble connaître vos offres ou vos prix.",
+      "Un départ suspect suivi d’une activité concurrente.",
+      "Des documents ou fichiers clients détournés."
+    ],
+    "actions": [
+      "Recherches en sources ouvertes sur les acteurs concernés.",
+      "Recoupement des indices et chronologie des faits.",
+      "Constat par commissaire de justice quand une preuve est nécessaire.",
+      "Rapport remis à la direction et à son avocat."
+    ],
+    "limite": "Pas d’écoutes, d’intrusion ni de captation illégale. Les éléments doivent être obtenus loyalement pour rester utilisables.",
+    "faq": [
+      [
+        "La preuve sera-t-elle recevable ?",
+        "Le juge apprécie les éléments présentés. L’agence veille à recueillir les preuves loyalement."
+      ],
+      [
+        "Pouvez-vous sécuriser nos locaux ?",
+        "La sécurisation technique des locaux relève d’autres professionnels."
+      ]
+    ],
+    "liens": [
+      39,
+      41,
+      27
+    ]
+  },
+  {
+    "id": 41,
+    "titre": "Contrefaçon",
+    "slug": "contrefacon",
+    "seo": "Contrefaçon : enquête et preuves | Détective privé à Nîmes",
+    "description": "Produits, marques ou modèles copiés : identifier la source, documenter la contrefaçon et préparer l’action. Devis gratuit.",
+    "intro": "Copier une marque, un modèle ou un produit porte atteinte à l’entreprise qui l’a créé. L’agence enquête sur l’origine et la diffusion des contrefaçons, et constitue un dossier à l’appui de l’action de votre conseil.",
+    "cas": [
+      "Des copies de vos produits vendues en ligne ou en boutique.",
+      "L’usage d’une marque ou d’un modèle proche du vôtre.",
+      "Un doute sur un circuit de distribution."
+    ],
+    "actions": [
+      "Identifier les vendeurs et les points de diffusion.",
+      "Réaliser des achats-tests et conserver les preuves, avec constat si nécessaire.",
+      "Documenter l’ampleur de la diffusion.",
+      "Remettre un dossier à votre conseil en propriété intellectuelle."
+    ],
+    "limite": "L’agence n’effectue ni saisie ni action contre le contrefacteur ; la saisie-contrefaçon relève de la procédure judiciaire.",
+    "faq": [
+      [
+        "Faut-il déposer la marque avant ?",
+        "Un titre de propriété est utile. Faites le point avec votre conseil."
+      ],
+      [
+        "Combien de temps pour un dossier ?",
+        "Le délai varie selon la diffusion des produits. Il est précisé dans le devis."
+      ]
+    ],
+    "liens": [
+      40,
+      27,
+      37
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420">
+<defs><pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48V0H48" stroke="#c6baaa" stroke-width=".7" fill="none"/></pattern></defs>
+<path fill="#f3ede2" d="M0 0h520v420H0z"/><path fill="url(#g)" d="M0 0h520v420H0z"/>
+<path d="M271 36l22 -7 10 29 30 9 10 14 12 -5 16 15 37 10 -12 23 -4 30 -28 30 -13 26 12 -3 15 26 -6 21 13 14 -6 17 20 12 -33 32 -17 7 -39 -16 -18 -3 -20 11 -16 18 2 21 -34 -2 -39 -14 -29 -5 -21 -16 14 -25 9 -55 8 18 -10 -40 -16 -12 -3 -16 -16 -20 -6 -21 -20 -5 -5 -14 -22 -12 18 -18 29 -6 24 9 18 -4 -6 -39 13 2 10 23 38 3 -6 -13 34 -13 12 -18 19 -5Z M408 341l12 -10 1 -11 4 25 -10 24 -10 -9Z" fill="#e5daca" stroke="#9e8a73" stroke-width="1.4"/>
+<circle cx="297" cy="301" r="52" stroke="#963e49" fill="#6b1f2a" fill-opacity=".08" stroke-dasharray="3 5"/>
+<circle cx="297" cy="301" r="7" stroke="#fff" stroke-width="2" fill="#6b1f2a"/>
+<text font-family="Georgia,serif" font-size="21" letter-spacing="5" x="195" y="188" fill="#65594b">FRANCE</text>
+<text font-family="Arial,sans-serif" x="310" y="297" font-size="18" fill="#6b1f2a">Nîmes</text>
+</svg>
